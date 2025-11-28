@@ -1,0 +1,34 @@
+# --- Python & Bytecode ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environments ---
+# Common names for virtual envs
+venv/
+env/
+.venv/
+.env
+
+# --- PyInstaller ---
+# Build artifacts
+build/
+dist/
+
+# NOTE: We generally DO NOT ignore the .spec file if it is custom
+# (like proctor_app.spec), but if you generate temp ones, you can ignore them.
+# *.spec
+
+# --- IDE & Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# --- Logs ---
+*.log
